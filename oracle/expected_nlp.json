@@ -1,0 +1,120 @@
+{
+  "models/nlp_examples/circle_packing.py": {
+    "source": "nlp_examples/circle_packing.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "Best of 300 random starts with Pyomo and IPOPT on the first five of ten circles. With ten circles different solvers and starts gave 6.947, 6.948 and 6.981, so no reliable reference value exists.",
+    "expected": {
+      "objective": 4.182807504125273
+    }
+  },
+  "models/nlp_examples/path_planning.py": {
+    "source": "nlp_examples/path_planning.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "Best of 61 starts with Pyomo and IPOPT; the start on the straight line gives 13.136881.",
+    "expected": {
+      "objective": 13.101487261337475
+    }
+  },
+  "models/nlp_examples/control_of_car.py": {
+    "source": "nlp_examples/control_of_car.py",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "Best of 41 starts with Pyomo and IPOPT, most of which give this value. From the upstream start this Pyomo model does not converge.",
+    "expected": {
+      "objective": 15.482130361540065
+    }
+  },
+  "models/nlp_examples/nmf.py": {
+    "source": "nlp_examples/NMF.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "scikit-learn, best of 20 starts, on 25 images of 10x10 pixels instead of 100 of 20x20.",
+    "expected": {
+      "objective": 44.136754211476145
+    }
+  },
+  "models/nlp_examples/phase_retrieval.py": {
+    "source": "nlp_examples/phase_retrieval.ipynb",
+    "kind": "derived",
+    "atol": 0.0001,
+    "note": "The measurements are free of noise, so the smallest deviation is zero. n=12 instead of 64.",
+    "expected": {
+      "objective": 0.0
+    }
+  },
+  "models/nlp_examples/sparse_recovery.py": {
+    "source": "nlp_examples/sparse_recovery.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "atol": 0.0001,
+    "note": "Three single trials instead of 100 trials on a grid. L1 values from CVXPY; half_objective is the sum of square roots at the signal, which the nonconvex problem recovers in the first trial.",
+    "expected": {
+      "l1_objective": [
+        97.37147620352444,
+        120.75021685189122,
+        141.0676347484229
+      ],
+      "l1_recovered": [
+        true,
+        true,
+        false
+      ],
+      "half_objective": 49.94381204645815
+    }
+  },
+  "models/nlp_examples/trimmed_log_reg.py": {
+    "source": "nlp_examples/trimmed_log_reg.py",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "CVXPY on synthetic data with 200 samples, 8 features and 3 percent flipped labels instead of MNIST. The trimmed value is the best of 40 starts of an alternating method.",
+    "expected": {
+      "clean": 54.16189972585415,
+      "attacked": 83.18171257751695,
+      "trimmed": 40.741775432949005
+    }
+  },
+  "models/nlp_examples/chemical_equilibrium.py": {
+    "source": "nlp_examples/chemical_equilibrium.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "Pyomo and IPOPT; the saved notebook output is -47.7611 with 1.6384 moles in total.",
+    "expected": {
+      "objective": -47.76109085936587,
+      "total": 1.6384381163966957
+    }
+  },
+  "models/nlp_examples/localization.py": {
+    "source": "nlp_examples/localization.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "Pyomo and IPOPT from the origin; local.",
+    "expected": {
+      "objective": 8.201487803347614,
+      "x": [
+        2.302989872934866,
+        -1.4030199958528404
+      ]
+    }
+  },
+  "models/nlp_examples/power_flow.py": {
+    "source": "nlp_examples/power_flow.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "Best of 41 starts with Pyomo and IPOPT; the flows printed by the notebook give the same cost. Other local optima are 3398.033 and 4246.485.",
+    "expected": {
+      "objective": 3087.8421005291243
+    }
+  },
+  "models/nlp_examples/portfolio_construction.py": {
+    "source": "nlp_examples/portfolio_construction.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "note": "Pyomo and IPOPT on synthetic returns of 30 assets in five sectors; the share prices used upstream are not redistributed. Local.",
+    "expected": {
+      "objective": 0.0014363701853986391
+    }
+  }
+}

@@ -1,0 +1,5 @@
+CVXPY examples in GAMSPy
+
+The models in this repository are derived from the CVXPY examples (https://github.com/cvxpy/examples), licensed under
+the Apache License, Version 2.0. The original files were modified: the CVXPY models were rewritten for GAMSPy, plots
+and prose were left out, and the generated data was stored in data/.

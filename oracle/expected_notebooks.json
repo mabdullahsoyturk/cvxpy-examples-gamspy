@@ -1,0 +1,309 @@
+{
+  "models/routing.py": {
+    "source": "routing.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "The saved notebook output is 8.30566. The second cell draws data for a grid but has no model.",
+    "expected": {
+      "objective": 8.305658582258479
+    }
+  },
+  "models/mmcf.py": {
+    "source": "MMCF.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "Generated instance with 12 nodes, 36 arcs and three commodities; the instance files are not in the upstream repository.",
+    "expected": {
+      "objective": 532.0000000001504
+    }
+  },
+  "models/notebooks/derivatives/fundamentals.py": {
+    "source": "notebooks/derivatives/fundamentals.ipynb",
+    "kind": "executed",
+    "rtol": 0.0001,
+    "atol": 1e-06,
+    "note": "Derivatives of the solution from diffcp. The port takes central differences of solutions.",
+    "expected": {
+      "solution": [
+        0.5612147702899878,
+        0.31496127076683544,
+        0.3689204528234448
+      ],
+      "change": [
+        -0.003936535715009263,
+        0.002859058329638654,
+        0.002890758431509972
+      ],
+      "perturbed": [
+        0.557327180361744,
+        0.31781684275719335,
+        0.3717783460303262
+      ],
+      "original": 0.2751324605253223,
+      "predicted": 0.227034371573444,
+      "actual": 0.22939101992013336
+    }
+  },
+  "models/notebooks/derivatives/queuing_design.py": {
+    "source": "notebooks/derivatives/queuing_design.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "atol": 2e-05,
+    "note": "Solution before and after an increase of all parameters by one percent.",
+    "expected": {
+      "objective": 4.457106781186549,
+      "mu": [
+        1.328427124746186,
+        1.6715728752538097
+      ],
+      "lam": [
+        0.828427124746186,
+        1.1715728752538108
+      ],
+      "mu_after": [
+        1.3400049033080352,
+        1.689995096699955
+      ],
+      "lam_after": [
+        0.8449553983541294,
+        1.1949455917386995
+      ]
+    }
+  },
+  "models/notebooks/derivatives/structured_prediction.py": {
+    "source": "notebooks/derivatives/structured_prediction.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "CVXPY on 40 inputs drawn with NumPy; upstream draws 100 with PyTorch.",
+    "expected": {
+      "objective": 1046.3796819538993,
+      "least_squares": 0.0004553774183396099
+    }
+  },
+  "models/notebooks/dqcp/concave_fractional_function.py": {
+    "source": "notebooks/dqcp/concave_fractional_function.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 0.4288819424791909
+    }
+  },
+  "models/notebooks/dqcp/hypersonic_shape_design.py": {
+    "source": "notebooks/dqcp/hypersonic_shape_design.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 0.14589721709602121,
+      "width": 0.989523952320495
+    }
+  },
+  "models/notebooks/dqcp/minimum_length_least_squares.py": {
+    "source": "notebooks/dqcp/minimum_length_least_squares.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 8
+    }
+  },
+  "models/notebooks/dgp/dgp_fundamentals.py": {
+    "source": "notebooks/dgp/dgp_fundamentals.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 2.000000000005499,
+      "x": 1.0000000000015765,
+      "y": 1.9999999999922813,
+      "z": 1.0000000000050324
+    }
+  },
+  "models/notebooks/dgp/max_volume_box.py": {
+    "source": "notebooks/dgp/max_volume_box.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 77.4596669231225,
+      "h": 7.745966692358315,
+      "wall_sensitivity": 0.8333333465258468,
+      "floor_sensitivity": 0.6666666534752611
+    }
+  },
+  "models/notebooks/dgp/pf_matrix_completion.py": {
+    "source": "notebooks/dgp/pf_matrix_completion.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "atol": 0.0001,
+    "expected": {
+      "objective": 4.702374203638728,
+      "X": [
+        [
+          1.0000000000000184,
+          4.636159476250611,
+          1.899999999989031
+        ],
+        [
+          0.4999186380588501,
+          0.8000000000016189,
+          0.3777412568179203
+        ],
+        [
+          3.1999999999664324,
+          5.899999999905347,
+          1.1422150651789325
+        ]
+      ]
+    }
+  },
+  "models/notebooks/dgp/power_control.py": {
+    "source": "notebooks/dgp/power_control.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "Upstream multiplies every interference gain by the sum of all powers, because the comprehension uses p instead of p[k]. The first two values follow that code; objective_separate_powers is derived with p[k].",
+    "expected": {
+      "objective": 0.9615384615574628,
+      "p": [
+        0.18653846154219,
+        0.16730769231108714,
+        0.23461538461996784,
+        0.19615384615781564,
+        0.1769230769264022
+      ],
+      "objective_separate_powers": 0.5534431309682957
+    }
+  },
+  "models/notebooks/dgp/rank_one_nmf.py": {
+    "source": "notebooks/dgp/rank_one_nmf.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 9.00000000000001,
+      "outer_product": [
+        [
+          1.0,
+          1.8437499999983642,
+          1.8999999999982318
+        ],
+        [
+          0.4338983050852711,
+          0.8000000000002588,
+          0.8244067796612478
+        ],
+        [
+          3.199999999994603,
+          5.899999999984815,
+          6.0799999999840875
+        ]
+      ]
+    }
+  },
+  "models/notebooks/tutorial.py": {
+    "source": "notebooks/tutorial.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "Every seventh of the 50 weights of the trade-off curve.",
+    "expected": {
+      "first": 1.000000000010898,
+      "maximum": 1.0,
+      "relaxed": 2.999999999994104,
+      "infeasible": true,
+      "unbounded": true,
+      "box_least_squares": 4.141338603716889,
+      "tradeoff": [
+        8.54218730543856,
+        8.547478825343436,
+        8.685969321012163,
+        11.26457765102044,
+        15.040078131017264,
+        15.040078131017468,
+        15.040078338483564,
+        15.04012611525711
+      ]
+    }
+  },
+  "models/notebooks/advanced.py": {
+    "source": "notebooks/advanced.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "atol": 1e-05,
+    "expected": {
+      "objective": 1.000000000010898,
+      "dual": 2.0000000000109073,
+      "norms": 6.828427124552027
+    }
+  },
+  "models/notebooks/pa3p18.py": {
+    "source": "notebooks/pa3p18.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "lower_bound": -34.41722426062946,
+      "upper_bound": -33.57725134530702
+    }
+  },
+  "models/notebooks/pa13p3.py": {
+    "source": "notebooks/pa13p3.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "atol": 1e-08,
+    "expected": {
+      "risk_unconstrained": 6.567201810522015e-05,
+      "risk_long_only": 0.0010193777600857573,
+      "risk_short_limit": 6.567201810522196e-05,
+      "long_only": [
+        -0.11230300091143193,
+        -0.10329506042586405,
+        -0.09500441155541521,
+        -0.08703484110692522,
+        -0.07762784092511626,
+        -0.0640419480924114,
+        -0.048851549815030496,
+        -0.0402846416763923,
+        -0.03561088373395896,
+        -0.03306107080822673,
+        -0.03166999618736389,
+        -0.030911082251087917,
+        -0.030497049554017996,
+        -0.03027117006746789,
+        -0.030147939414550556,
+        -0.0300807097361277,
+        -0.030044031968744018,
+        -0.030024022053609597,
+        -0.03001310543880698,
+        -0.030007149807766465
+      ],
+      "short_limit": [
+        -0.1461101572334227,
+        -0.13486394056894613,
+        -0.125030661357009,
+        -0.11687731944049222,
+        -0.11034098375022978,
+        -0.10483952949770967,
+        -0.09922828081396484,
+        -0.0922460513691792,
+        -0.08328372598397431,
+        -0.07205349516512093,
+        -0.05592210542265026,
+        -0.044142050306071726,
+        -0.03771532958448274,
+        -0.03420917118160986,
+        -0.03229635323314357,
+        -0.03125279727144577,
+        -0.030683475425596164,
+        -0.030372876496493936,
+        -0.030203426306829265,
+        -0.030110981149789023
+      ]
+    }
+  },
+  "models/notebooks/soc.py": {
+    "source": "notebooks/soc.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "atol": 1e-05,
+    "expected": {
+      "objective": 33.78466829754503,
+      "midpoint": [
+        5.080277516371279,
+        3.318696156210451
+      ]
+    }
+  }
+}

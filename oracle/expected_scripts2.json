@@ -1,0 +1,501 @@
+{
+  "models/fig6_9.py": {
+    "source": "fig6_9.py",
+    "kind": "executed",
+    "rtol": 0.0001,
+    "atol": 0.0001,
+    "expected": {
+      "objectives": [
+        1.4757061967992728e-10,
+        1.4238919385981987,
+        1.8972970156752387,
+        2.344762712259334,
+        2.768515953916955,
+        3.166599405654682,
+        3.534427848171571,
+        3.8640701022510737,
+        4.142949800857667,
+        4.354694618247491
+      ]
+    }
+  },
+  "models/floor_packing.py": {
+    "source": "floor_packing.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 105.33840716770746
+    }
+  },
+  "models/fmmc.py": {
+    "source": "fmmc.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objectives": [
+        0.707106783661102,
+        0.6363636363669619,
+        0.42857142857532227,
+        0.2500000000143271
+      ]
+    }
+  },
+  "models/qcqp.py": {
+    "source": "qcqp.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "Unseeded upstream; seed 6 is the first one that gives a feasible instance.",
+    "expected": {
+      "objective": -0.6164163968554088
+    }
+  },
+  "models/sdp.py": {
+    "source": "sdp.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 7.269979333045179
+    }
+  },
+  "models/engineering_design/truss_topology_design.py": {
+    "source": "engineering_design/truss_topology_design.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "weights": [
+        5.122635405154039,
+        3.4147503902665126,
+        2.049032442272699,
+        1.02474398099732,
+        0.5125997505892902
+      ]
+    }
+  },
+  "models/admm_example.py": {
+    "source": "admm_example.py",
+    "kind": "executed",
+    "rtol": 2e-05,
+    "atol": 1e-05,
+    "note": "The iterate inherits the tolerance of 550 inner conic solves; it is 2e-6 away from the closed form.",
+    "expected": {
+      "z": [
+        0.7380241834520368,
+        0.4006450470422264,
+        0.1898977109281266
+      ]
+    }
+  },
+  "models/consensus_admm.py": {
+    "source": "consensus_admm.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "admm_lasso.py is the same script.",
+    "expected": {
+      "objective": 20.68674564359399,
+      "admm_objective": 20.68680133011299
+    }
+  },
+  "models/admm_svm_pool.py": {
+    "source": "admm_svm_pool.py",
+    "kind": "executed",
+    "rtol": 0.0001,
+    "atol": 1e-05,
+    "note": "Consensus iterate after ten rounds, sensitive to the inner tolerance.",
+    "expected": {
+      "w": [
+        0.17485479316817193,
+        0.13893302720224035,
+        0.10816928241867607,
+        0.07807266327814083,
+        0.1382521550846328,
+        0.04591360362316988,
+        0.1272124529176478,
+        0.0669339686348513,
+        0.059070274235750696,
+        0.16389944542889864,
+        -0.09766823803887259
+      ],
+      "misclassified": 81
+    }
+  },
+  "models/admm_svm_procs.py": {
+    "source": "admm_svm_procs.py",
+    "kind": "executed",
+    "rtol": 0.0001,
+    "atol": 1e-05,
+    "note": "Consensus iterate after 20 rounds; the worker processes are replaced by a serial loop.",
+    "expected": {
+      "w": [
+        0.10129927946329806,
+        0.10764038160464345,
+        0.09605884421386711,
+        0.1167911176112687,
+        0.08833734760459261,
+        0.1128294599671311,
+        0.09621411160000544,
+        0.10071660016933406,
+        0.10704291642809204,
+        0.06759868074046602,
+        -0.06927486520929199
+      ],
+      "misclassified": 432
+    }
+  },
+  "models/mpi_consensus_admm.py": {
+    "source": "mpi_consensus_admm.py",
+    "kind": "derived",
+    "rtol": 0.0001,
+    "note": "Upstream redraws the matrices in every iteration, so its iterates are not reproducible. The data is drawn once here (m=30, n=60 instead of 500 and 1000) and the same iteration is run with CVXPY. The iterate inherits the tolerance of 50 inner solves.",
+    "expected": {
+      "admm_objective": 21.130836882326108
+    }
+  },
+  "models/advanced/acent.py": {
+    "source": "advanced/acent.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 0.5866964319678576,
+      "x": [
+        6.526352249804292,
+        0.22076270085415717,
+        4.094424325212829,
+        0.7739445236243482,
+        0.456719223624137,
+        0.9806918389931433,
+        0.2815351640495484,
+        2.874358755711925,
+        0.6383839767890757,
+        0.526459101025409
+      ]
+    }
+  },
+  "models/advanced/circuits.py": {
+    "source": "advanced/circuits.py",
+    "kind": "executed",
+    "atol": 1e-05,
+    "expected": {
+      "voltages": [
+        -1.5543122344752188e-15,
+        -2.000000000000001,
+        -10.000000000000005
+      ]
+    }
+  },
+  "models/advanced/image_processing.py": {
+    "source": "advanced/image_processing.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 0.001314970537032271
+    }
+  },
+  "models/advanced/optimal_control.py": {
+    "source": "advanced/optimal_control.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 27.172060486472688
+    }
+  },
+  "models/advanced/stock_tradeoff.py": {
+    "source": "advanced/stock_tradeoff.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "Every eleventh of the 100 upstream risk aversion values.",
+    "expected": {
+      "objectives": [
+        11.309736745028864,
+        9.167994601881361,
+        7.235403699797725,
+        5.823671628094367,
+        4.993614585710393,
+        4.439562920388195,
+        4.018473029977866,
+        3.6340905583555423,
+        3.1407829907464606,
+        2.5243000623206404
+      ]
+    }
+  },
+  "models/advanced/discrete_tomography.py": {
+    "source": "advanced/cheshire_tomography.py",
+    "kind": "derived",
+    "note": "Same constraints as upstream on a simple geometric 16x16 pattern instead of the upstream picture; solved with CVXPY and HiGHS.",
+    "expected": {
+      "objective": 84
+    }
+  },
+  "models/expr_trees/helloworld.py": {
+    "source": "expr_trees/helloworld.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "n=200 and m=20 instead of 1000 and 100.",
+    "expected": {
+      "objective": 921.4497678346391
+    }
+  },
+  "models/expr_trees/convolution_1d.py": {
+    "source": "expr_trees/1D_convolution.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "n=100 and m=101 instead of 1000 and 1001. The noise term, commented out upstream, is switched on; without it the optimum is zero.",
+    "expected": {
+      "objective": 13.348288313891327
+    }
+  },
+  "models/expr_trees/portfolio.py": {
+    "source": "expr_trees/portfolio.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "n=200 instead of 8000.",
+    "expected": {
+      "objective": -0.13879114774883783
+    }
+  },
+  "models/expr_trees/portfolio_profiler.py": {
+    "source": "expr_trees/portfolio_profiler.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "n=500 and m=20 with density 0.1 instead of 10000, 100 and 0.01.",
+    "expected": {
+      "objective": -0.13493802872975533
+    }
+  },
+  "models/expr_trees/inpainting.py": {
+    "source": "expr_trees/inpainting.py",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "Same model on a synthetic 32x32 image; the photo upstream loads from SciPy is no longer shipped.",
+    "expected": {
+      "objective": 11.052893632962444
+    }
+  },
+  "models/branch_and_bound.py": {
+    "source": "branch_and_bound.py",
+    "kind": "executed",
+    "note": "Upstream visits 3913 nodes; the optimum was confirmed by enumerating all 2^20 points.",
+    "expected": {
+      "objective": 105.31568418816113,
+      "x": [
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        -1.0
+      ]
+    }
+  },
+  "models/relax_and_round.py": {
+    "source": "relax_and_round.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "atol": 1e-05,
+    "note": "Sizes 1 to 12 instead of 1 to 35; the 20-dimensional example before the loop is skipped.",
+    "expected": {
+      "relaxed": [
+        0.41811123119480975,
+        0.15485190271623683,
+        0.434834527006132,
+        13.306819602782042,
+        4.255346081257603,
+        2.3432268491749952,
+        7.269397388153858,
+        0.5901707893075144,
+        5.056661181163308,
+        10.525280196220335,
+        8.453868824589707,
+        1.5921523006257496
+      ],
+      "rounded": [
+        0.41811123118994864,
+        0.1548519026553851,
+        0.43483452700136166,
+        13.306819602737999,
+        5.05163884805344,
+        2.5706773211690845,
+        8.088645420397826,
+        7.195910931746185,
+        5.764164071903624,
+        11.046683004975119,
+        12.05996893920876,
+        9.62887116887011
+      ],
+      "truth": [
+        0.41811123118994864,
+        0.15485190265538484,
+        0.4348345270013608,
+        13.306819602737914,
+        5.0516388480534244,
+        2.570677321169075,
+        8.08864542039754,
+        2.7452828185648546,
+        5.764164071903607,
+        11.046683004974927,
+        10.464778555934046,
+        7.468032638900775
+      ]
+    }
+  },
+  "models/extensions/feature_selection.py": {
+    "source": "extensions/feature_selection.py",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "Best of the 210 supports with six features, each solved with CVXPY. Upstream uses an ADMM heuristic without a guarantee.",
+    "expected": {
+      "objective": 1.618060125974448
+    }
+  },
+  "models/extensions/integer_ls.py": {
+    "source": "extensions/integer_ls.py",
+    "kind": "derived",
+    "note": "Enumeration of the eight points.",
+    "expected": {
+      "objective": 4,
+      "x": [
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  "models/extensions/sudoku.py": {
+    "source": "extensions/sudoku.py",
+    "kind": "derived",
+    "note": "Completed grid printed in the upstream script, of which 27 entries are given.",
+    "expected": {
+      "grid": [
+        [
+          0,
+          6,
+          1,
+          4,
+          3,
+          8,
+          5,
+          7,
+          2
+        ],
+        [
+          5,
+          3,
+          4,
+          7,
+          6,
+          2,
+          1,
+          0,
+          8
+        ],
+        [
+          2,
+          7,
+          8,
+          1,
+          5,
+          0,
+          6,
+          3,
+          4
+        ],
+        [
+          3,
+          8,
+          5,
+          2,
+          1,
+          6,
+          7,
+          4,
+          0
+        ],
+        [
+          7,
+          0,
+          2,
+          3,
+          4,
+          5,
+          8,
+          6,
+          1
+        ],
+        [
+          1,
+          4,
+          6,
+          0,
+          8,
+          7,
+          3,
+          2,
+          5
+        ],
+        [
+          8,
+          5,
+          3,
+          6,
+          0,
+          4,
+          2,
+          1,
+          7
+        ],
+        [
+          6,
+          2,
+          0,
+          5,
+          7,
+          1,
+          4,
+          8,
+          3
+        ],
+        [
+          4,
+          1,
+          7,
+          8,
+          2,
+          3,
+          0,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "models/extensions/three_sat.py": {
+    "source": "extensions/three_sat.py",
+    "kind": "derived",
+    "note": "The instance is generated around a satisfying assignment, so all clauses can be satisfied.",
+    "expected": {
+      "satisfied": 750
+    }
+  },
+  "models/extensions/tsp.py": {
+    "source": "extensions/tsp.py",
+    "kind": "derived",
+    "note": "Dynamic program over subsets. Upstream compares an ADMM heuristic with a time-limited solver run.",
+    "expected": {
+      "objective": 461.0885503233661
+    }
+  }
+}

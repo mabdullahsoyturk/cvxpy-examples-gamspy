@@ -1,0 +1,444 @@
+{
+  "models/notebooks/www/entropic_portfolio.py": {
+    "source": "notebooks/WWW/Entropic Portfolio.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "The upstream prices are downloaded and not bundled; both sides use the same synthetic returns.",
+    "expected": {
+      "evar": 0.019483360626417465,
+      "edar_ratio": 78.58408924891701
+    }
+  },
+  "models/notebooks/www/relativistic_value_at_risk_portfolio.py": {
+    "source": "notebooks/WWW/Relativistic Value at Risk Portfolio.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "The upstream prices are downloaded and not bundled; both sides use the same synthetic returns.",
+    "expected": {
+      "objective": 0.020497486223052037
+    }
+  },
+  "models/notebooks/www/kurtosis_portfolio.py": {
+    "source": "notebooks/WWW/Kurtosis Portfolio.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "atol": 0.0002,
+    "note": "The upstream prices are downloaded and not bundled; both sides use the same synthetic returns. The weights are less sharply determined than the optimum.",
+    "expected": {
+      "objective": 0.11310609463814975,
+      "x": [
+        6.983879620963934e-10,
+        0.08702544264652237,
+        0.004629550781702106,
+        0.19835963239123555,
+        0.0037287462281922813,
+        0.04701848278470798,
+        0.016581188553308333,
+        1.8241562276398303e-10,
+        0.2956712453001086,
+        0.18813660316301445,
+        1.5552751778360643e-10,
+        0.06950633786133652,
+        0.049282196760333165,
+        0.040060572493208615
+      ]
+    }
+  },
+  "models/notebooks/www/approximate_kurtosis_portfolio.py": {
+    "source": "notebooks/WWW/Approximate Kurtosis Portfolio.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "The upstream prices are downloaded and not bundled; both sides use the same synthetic returns.",
+    "expected": {
+      "objective": 0.09909566223111935
+    }
+  },
+  "models/notebooks/www/soc_portfolio.py": {
+    "source": "notebooks/WWW/SOC Portfolio.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "The upstream prices are downloaded and not bundled; both sides use the same synthetic returns.",
+    "expected": {
+      "min_variance": 4.59032934080062e-05,
+      "max_return": 0.0011441228553404701,
+      "min_deviation": 0.006775196897081763,
+      "max_return_cone": 0.001144122868636917
+    }
+  },
+  "models/notebooks/www/gini_portfolio.py": {
+    "source": "notebooks/WWW/Gini Portfolio.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "100 periods and 20 assets instead of 200 to 1000 and 100.",
+    "expected": {
+      "Yitzhaki": 13.214893957064186,
+      "Murray": 13.214893957064067,
+      "Cajas": 13.214835209789564
+    }
+  },
+  "models/notebooks/www/channel_capacity.py": {
+    "source": "notebooks/WWW/Channel_capacity_BV4.57.ipynb",
+    "kind": "executed",
+    "atol": 1e-05,
+    "expected": {
+      "objective": 0.1887218755556095,
+      "x": [
+        0.5000006970332079,
+        0.4999993029547562
+      ]
+    }
+  },
+  "models/notebooks/www/water_filling.py": {
+    "source": "notebooks/WWW/water_filling_BVex5.2.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 0.8630462173439892
+    }
+  },
+  "models/notebooks/www/optimal_power_gaussian_channel.py": {
+    "source": "notebooks/WWW/optimal_power_gaussian_channel_BV4.62.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 2.4513124645164486
+    }
+  },
+  "models/notebooks/www/maximise_minimum_sinr.py": {
+    "source": "notebooks/WWW/maximise_minimum_SINR_BV4.20.ipynb",
+    "kind": "executed",
+    "note": "Bracket of the bisection at tolerance 0.001.",
+    "expected": {
+      "lower": 0.8749961853027344,
+      "upper": 0.8755922317504883
+    }
+  },
+  "models/notebooks/www/least_squares.py": {
+    "source": "notebooks/WWW/least_squares.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 7.005909828287485,
+      "x": [
+        0.1749241766798715,
+        -0.38102550923233375,
+        0.34732251160223304,
+        0.017309801342588853,
+        -0.08457840178078899,
+        -0.08134019341748554,
+        0.29311899924386187,
+        0.2701976179937027,
+        0.17493178511499125,
+        -0.2395344891148787,
+        0.6409793500077683,
+        -0.41633637090989695,
+        0.12799688392957248,
+        0.10639419853421686,
+        -0.32158410926709974
+      ]
+    }
+  },
+  "models/notebooks/www/linear_program.py": {
+    "source": "notebooks/WWW/linear_program.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": -15.220912604467216
+    }
+  },
+  "models/notebooks/www/quadratic_program.py": {
+    "source": "notebooks/WWW/quadratic_program.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 86.89141585666016
+    }
+  },
+  "models/notebooks/www/socp.py": {
+    "source": "notebooks/WWW/socp.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": -5.7185161204183235
+    }
+  },
+  "models/notebooks/www/sdp.py": {
+    "source": "notebooks/WWW/sdp.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 2.6543480293585744
+    }
+  },
+  "models/notebooks/www/mixed_integer_quadratic_program.py": {
+    "source": "notebooks/WWW/mixed_integer_quadratic_program.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 13.660003257778833
+    }
+  },
+  "models/notebooks/www/mtsp.py": {
+    "source": "notebooks/WWW/mTSP_en.ipynb",
+    "kind": "executed",
+    "expected": {
+      "one_salesman": 22.31000388184043,
+      "three_salesmen": 28.302866051738693
+    }
+  },
+  "models/notebooks/www/max_entropy.py": {
+    "source": "notebooks/WWW/max_entropy.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 5.480901486373736
+    }
+  },
+  "models/notebooks/www/censored_data.py": {
+    "source": "notebooks/WWW/censored_data.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "atol": 1e-05,
+    "expected": {
+      "objective": 100.38441309131638,
+      "c": [
+        0.6197058183229819,
+        0.16289535789434037,
+        0.9560860509349045,
+        0.5251637212994071,
+        0.579544334098568,
+        0.6702268199402898,
+        0.08855109492861639,
+        0.6013083084899216,
+        -0.27252811944844346,
+        -0.025188734882907595,
+        0.6981825329373611,
+        0.8824151900832902,
+        0.4352742589794276,
+        0.8848141026224079,
+        0.11263482876718929,
+        0.6070119812543886,
+        0.10914103832181432,
+        1.0781878397250648,
+        0.12440884004671621,
+        1.3112467468218094,
+        0.5517232740115384,
+        -0.15040273197470852,
+        -0.21464232037890799,
+        0.4282669046547481,
+        0.48603713853636155,
+        0.5397859395454145,
+        0.8554474176668817,
+        1.2063747429940772,
+        0.9403935809319571,
+        0.7218426437695312
+      ]
+    }
+  },
+  "models/notebooks/www/fault_detection.py": {
+    "source": "notebooks/WWW/fault_detection.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "500 faults and 100 sensors instead of 2000 and 200.",
+    "expected": {
+      "objective": 13.786434541518208
+    }
+  },
+  "models/notebooks/www/l1_trend_filter.py": {
+    "source": "notebooks/WWW/l1_trend_filter.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "Synthetic series of 400 points; the index levels used upstream are not redistributed.",
+    "expected": {
+      "objective": 1.20108316754729
+    }
+  },
+  "models/notebooks/www/robust_kalman.py": {
+    "source": "notebooks/WWW/robust_kalman.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "200 time steps instead of 1000.",
+    "expected": {
+      "kalman": 2202.494621625212,
+      "robust": 7727.169720367471
+    }
+  },
+  "models/notebooks/www/kalman_sparse_input.py": {
+    "source": "notebooks/WWW/alt_versions/kalman_sparse_input.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "200 time steps instead of 1000.",
+    "expected": {
+      "noise": 0.024180980743229906,
+      "outliers": 0.3225962273519614,
+      "missing": 0.053755774961611706
+    }
+  },
+  "models/notebooks/www/tv_inpainting.py": {
+    "source": "notebooks/WWW/tv_inpainting.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "Synthetic 24x24 images; the upstream pictures are not redistributed.",
+    "expected": {
+      "grey": 28.21774259753917,
+      "color": 62.08708562314504
+    }
+  },
+  "models/notebooks/www/interdiction.py": {
+    "source": "notebooks/WWW/interdiction.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "The second reweighting round is not compared, it depends on which optimum the first one returns.",
+    "expected": {
+      "path": -6.008928487943109,
+      "allocation": -22.24248074001214,
+      "path_after": -22.242480741012013,
+      "guards": 9.858376980048346
+    }
+  },
+  "models/notebooks/www/parade_route.py": {
+    "source": "notebooks/WWW/parade_route.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "first_round": 13.942757866620246
+    }
+  },
+  "models/notebooks/www/equitable_allocation.py": {
+    "source": "notebooks/WWW/equitable_allocation.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objectives": [
+        98.91646892936598,
+        0.874849738257648,
+        1588.6327267103256,
+        651.470465834293,
+        65.3477580216671
+      ],
+      "floors": [
+        98.91646892664654,
+        92.20272674806597,
+        85.48898456594266,
+        78.77524238500713,
+        72.06150018009228,
+        65.3477580216671,
+        58.634015840187686,
+        51.92027365855274,
+        45.20653147654588,
+        38.49278929537294,
+        31.779047113921933
+      ],
+      "powers": [
+        110.64545408763432,
+        1588.6327267103256,
+        2329148.26800992,
+        0.0005276241484556762,
+        0.02076000004657034,
+        0.23727414953469078,
+        0.5535080125193015
+      ],
+      "offsets": [
+        651.470465834293,
+        715.028560060744,
+        778.5866542903398,
+        842.1447485178179,
+        865.4333770410533,
+        1002.0807521105611
+      ],
+      "infeasible": true
+    }
+  },
+  "models/notebooks/www/mm.py": {
+    "source": "notebooks/WWW/MM.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 5.573112241767519,
+      "augmented_lagrangians": [
+        4.044056157609589,
+        5.532854080994085,
+        5.564868579112021,
+        5.569937499199798,
+        5.572910416680708,
+        5.572966258997648,
+        5.572966934790818,
+        5.572967610583988,
+        5.572968286377159,
+        5.572968962170329
+      ]
+    }
+  },
+  "models/notebooks/www/ant_array_min_beamwidth.py": {
+    "source": "notebooks/WWW/ant_array_min_beamwidth.ipynb",
+    "kind": "executed",
+    "rtol": 0.0001,
+    "expected": {
+      "halfbeam": 10.0,
+      "objective": 1.3925548630019138
+    }
+  },
+  "models/notebooks/www/clock_mesh.py": {
+    "source": "notebooks/WWW/clock_mesh.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "Delays 50, 100 and 150 instead of 50 values in this range.",
+    "expected": {
+      "objectives": [
+        148.93942008529498,
+        138.66561812205106,
+        137.1720647632567
+      ]
+    }
+  },
+  "models/notebooks/www/fir_chebychev_design.py": {
+    "source": "notebooks/WWW/fir_chebychev_design.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 0.4999999999999998
+    }
+  },
+  "models/notebooks/www/min_condition_number_by_scaling.py": {
+    "source": "notebooks/WWW/min_condition_number_by_scaling.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "Upstream writes the matrix inequalities elementwise (>= instead of >>). The value with the matrix inequality follows from the closed form (1 + rho) / (1 - rho) for two columns, minimized over P.",
+    "expected": {
+      "objective": 1.5097527463636624,
+      "condition_number": 1.7548713094320065,
+      "objective_matrix_inequality": 3.079572750227687
+    }
+  },
+  "models/notebooks/www/nonneg_matrix_fact.py": {
+    "source": "notebooks/WWW/nonneg_matrix_fact.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "After the first step one row of X is zero, so the next Y is not unique and later residuals depend on the solver.",
+    "expected": {
+      "first_residuals": [
+        2.7655455688894,
+        0.5842407195034085
+      ]
+    }
+  },
+  "models/notebooks/www/sparse_covariance_est.py": {
+    "source": "notebooks/WWW/sparse_covariance_est.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objectives": [
+        -16.167608188028307,
+        -22.545759486963696,
+        -26.9894057442942
+      ]
+    }
+  },
+  "models/notebooks/www/sparse_solution.py": {
+    "source": "notebooks/WWW/sparse_solution.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "objective": 28.58239415726345,
+      "nnz_l1": 40,
+      "nnz_log": 33
+    }
+  }
+}
